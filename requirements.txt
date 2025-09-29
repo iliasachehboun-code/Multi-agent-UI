@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+python-dotenv
+openai>=1.40.0
+anthropic>=0.34.0
+yfinance
+duckduckgo-search
